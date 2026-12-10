@@ -4,7 +4,7 @@
 > Decisions and the reasons for them live in `CLAUDE.md` (decision log). This file is the to-do list.
 > 👤 = needs the owner (login, payment, or a click Claude can't make). 🤖 = Claude can do it.
 
-_Last updated: 2026-11-26_
+_Last updated: 2026-12-10_
 
 ## 🚨 Traction check (2026-11-15)
 
@@ -13,6 +13,7 @@ _Last updated: 2026-11-26_
 - Cause 2, activation: the one stranger signed in and left without uploading. Signup is required before trying anything with your own file.
 - Update 2026-11-23 (Search Console, 23 Oct–19 Nov): ~470 impressions, **1 click**, homepage 1 impression (not ranking for "bank statement converter"). Impressions come from password/how-to pages at positions 20–70. Search won't bring users for 2–4 months; manual distribution is the channel now.
 - Update 2026-11-26 (Search Console, to 22 Nov): impressions rising ~10/day → ~60/day, avg position 45 → ~20, still **1 click** in total (SBI password page). Homepage 2 impressions. Most pages sit on page 2–7 of Google. Outreach drafts in `marketing/launch-week.md` not yet sent/posted.
+- Update 2026-12-10 (Search Console, 28 days to 8 Dec): 519 impressions, **1 click**, avg position 37. Top pages are still password/how-to guides; the converter pages and homepage barely appear. Impressions are flat at ~18/day (down from the ~60/day peak on 26 Nov). Gmail: **none of the launch-week outreach has been sent** (no sent mail since 20 Nov); AlternativeTo listing still waiting for review; no user email to support@.
 - [x] 🤖 **Try without signup** (2026-11-23): logged-out visitors convert the first 5 pages of one statement and see the verified result; downloading needs a free account (the result stays in the tab through sign-up). Limits in memory (`lib/guest.ts`): 2 per IP per day, 50 per day in total, failures don't count. Nothing is saved for guests. Homepage/SEO perks now say "Try it without signing up".
 - [ ] 👤 **Turnstile keys** (optional; the trial works without them, limited by IP and the daily cap): Cloudflare → Turnstile → Add widget, domain bankstatementtosheets.com, mode Managed → put the site key in `TURNSTILE_SITE_KEY` and the secret in `TURNSTILE_SECRET_KEY` on Render.
 - [ ] 👤 Check the guest trial on prod in a private window (upload a statement, see the preview, sign up, download).
