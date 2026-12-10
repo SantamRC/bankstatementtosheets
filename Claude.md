@@ -38,6 +38,11 @@ small businesses → personal finance/tax users.
 | BankConv | $2.99/doc or $29–79/mo; first 5 pages free | Per-document pricing is confusing |
 | Bank Parser, CreditCardToExcel, BankStmtConverter | Pay-as-you-go from ~$1.99; $49/mo business plans | Commodity products with weak trust signals |
 
+**How competitors got users (researched 2026-12-10, from self-reported founder interviews):**
+- BankStatementConverter.com (Angus Cheng, launched Apr 2021): first users came from Google Search Ads (about $5K over 6 months, never profitable). Ads were stopped in Sep 2021 and organic search took over; revenue only picked up from Dec 2021, about 8 months after launch. Upload-first homepage with no signup. Adding bank-specific parsing raised paid conversion. One fintech customer (about 10k docs/mo) tripled revenue in 2022. Automated cold email (about 1 sale per 1,000) and an HN front-page post (0 sales) failed. By late 2023: about 11K visitors/mo, 1.3% upload→paid, $0 ad spend.
+- DocuClipper: marketplace listings (Xero App Store, AWS Marketplace, G2 with ~118 reviews), "X vs Y" and "alternatives" blog pages, and a focus on accounting firms.
+- MoneyThumb: 2qbo bundles for QuickBooks ProAdvisors since the desktop era, plus press releases and lender-platform integrations.
+
 **Common user pains:** silent errors (dropped rows, flipped signs), scanned PDFs failing, confusing credit pricing,
 having to clean the output in Excel, privacy worries.
 
